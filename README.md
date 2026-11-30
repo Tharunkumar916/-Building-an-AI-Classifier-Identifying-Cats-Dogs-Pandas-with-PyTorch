@@ -22,6 +22,8 @@ Kaggle Cats vs Dogs vs Pandas Dataset
 .Epochs: 12
 
 # Program:
+# Name:Tharun Kumar V
+# Regno:212224240173
 
 ```
 
@@ -240,4 +242,9 @@ print("Model saved successfully!")
 files.download(model_path)
 
 ```
+# OUTPUT:
+<img width="336" height="412" alt="image" src="https://github.com/user-attachments/assets/dbdca432-1770-4e35-a4f8-5f42a175e866" />
+
+# RESULT:
+The model reports test loss, test accuracy, confusion matrix, and example predictions.
 
